@@ -1,0 +1,12 @@
+main:
+  - title: "Essays"
+    url: /posts/
+
+  - title: "Projects"
+    url: /projects/
+
+  - title: "Reading"
+    url: /reading/
+
+  - title: "About"
+    url: /about/

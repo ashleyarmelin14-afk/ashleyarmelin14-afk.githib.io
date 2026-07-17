@@ -1,2 +1,69 @@
-# Importing theme from Jekyll
-theme: jekyll-theme-modernist
+remote_theme: "mmistakes/minimal-mistakes"
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+  - jekyll-feed
+
+# Site settings
+title: "TechTalks with Ashley"
+name: "Ashley Armelin"
+description: "Exploring AI, technology, product, and responsible innovation."
+url: ""
+baseurl: ""
+
+# Theme appearance
+minimal_mistakes_skin: "mint"
+
+# Markdown
+markdown: kramdown
+
+# Author profile
+author:
+  name: "Ashley Armelin"
+  avatar: "/assets/images/profile.jpeg"
+  bio: "Technical product professional exploring technology, ethics, and the future of AI."
+  location: "Boston, MA"
+  links:
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/ashley-armelin"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/ashleyarmelin14-afk"
+
+# Navigation
+include:
+  - _pages
+
+# Collections
+collections:
+  posts:
+    output: true
+    permalink: /:collection/:path/
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      comments: false
+      share: true
+      related: true
+
+atom_feed:
+  hide: false
+
+include:
+  - _pages
